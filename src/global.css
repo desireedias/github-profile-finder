@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container{
+    max-width: 960px;
+    margin: auto;
+    width: 100%;
+}
+
+.search{
+    display: flex;
+    justify-content: space-between;
+}
+
+.titulo-busca{
+    color: #3c40c6;
+    padding: 16px;
+    text-align: center;
+    margin-top: 40px;
+
+
+}
+
+.input-profile{
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: solid 1px #3c41c693;;
+    border-radius: 16px ;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.input-profile:focus{
+    outline: none;
+    border: solid 2px #3c40c6;;
+}
+
+.erro-message{
+    color: red;
+    text-align: center;
+}

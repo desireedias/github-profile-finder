@@ -1,0 +1,55 @@
+.list{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    color:#1e272e;
+
+}
+
+.listItem{
+    list-style: none;
+    align-items: center;
+    padding: 16px;
+    border: solid 1px #3c40c6;
+    border-radius: 16px;
+    box-shadow: 2px 4px 6px 1px rgba(0, 0, 0, 0.1);
+}
+
+.listItem b{
+    color:  #3c40c6;;
+    margin-bottom: 8px;
+}
+
+.itemName, .itemLanguage{
+    margin-bottom: 8px;
+}
+
+
+
+.itemName b, .itemLanguage b{
+    margin-left: 8px;
+}
+
+.itemLanguage{
+
+}
+
+.itemLink{
+    display: block;
+    align-items: center;
+    background-color:#ffde59cc;
+    box-shadow: 2px 4px 3px -1px rgba(0, 0, 0, 0.1);
+    color: #3c40c6;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 8px;
+    font-size: 14px;
+    padding: 5px;
+    text-decoration: none;
+    border-radius: 12px;
+
+}
+
+.itemLink:hover{
+    background-color:#ffde59;
+}
